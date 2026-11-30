@@ -434,7 +434,7 @@ SECCIONES = [
         "correcta": "El sueldo base, comisiones, bonificaciones regulares, utilidades y cualquier otra retribución económica accesoria"
     },
     {
-        "id": 32,
+"id": 32,
         "eje": "Módulo IV: Trabajo de Igual Valor e Igualdad Salarial",
         "titulo": "32. Estructura de Bandas Salariales y Criterios Transparentes",
         "contenido": "Las organizaciones comprometidas con la equidad implementan estructuras formales de bandas salariales basadas en una valoración técnica de los puestos. Estas bandas definen rangos mínimos, medios y máximos de retribución para cada categoría ocupacional, eliminando la discrecionalidad y el favoritismo en la fijación de sueldos.<br><br>Los criterios para acceder a incrementos, bonos por desempeño o promociones dentro de la banda salarial deben ser absolutamente transparentes, públicos y fundamentados en el mérito evaluado objetivamente.<br><br>Para ti como trabajador, contar con una estructura de bandas salariales visible significa tener certeza sobre tus posibilidades de crecimiento económico y las exigencias necesarias para escalar dentro de tu categoría profesional.<br><br>La transparencia en las escalas de compensación previene conflictos, elimina la brecha salarial arbitraria y consolida un modelo de gestión corporativa basado en la justicia distributiva y la meritocracia.",
