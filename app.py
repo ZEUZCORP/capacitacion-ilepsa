@@ -162,7 +162,6 @@ components.html(
 # FASE 1: LOGIN
 # =========================================================
 if st.session_state.paso == "login":
-    # CARGA DEL LOGO CON EL NOMBRE EXACTO QUE LE PONE GITHUB
     try:
         nombre_logo = "logo_ilepsa.png.png"
         if not os.path.exists(nombre_logo):
@@ -524,7 +523,8 @@ elif st.session_state.paso == "evaluacion":
                 else:
                     btn_siguiente = st.button("Enviar Respuesta", type="primary", key=f"btn_enviar_{sec_idx}", use_container_width=True)
                     if btn_siguiente:
-                        if respuesta == seccion['correcta']:
+                        correcta_real = seccion['correcta'] if seccion['correcta'] in seccion['opciones'] else seccion['opciones'][0]
+                        if str(respuesta).strip() == str(correcta_real).strip():
                             st.session_state[key_estado_msg] = "exito"
                             st.rerun()
                         else:
@@ -695,7 +695,7 @@ elif st.session_state.paso == "certificado":
         <div class="cedula-texto">Cédula de Identidad N° <b>{st.session_state.cedula}</b></div>
         
         <div class="cuerpo-texto">
-          Por haber cumplido y aprobado satisfactoriamente el programa de formación corporativa en cumplimiento del <b>Artículo 3 del Acuerdo Ministerial MDT-2025-006</b>, abordando los ejes de derechos laborales de mujeres y hombres, igualdad de género, erradicación de violencia y non discriminación en el centro de trabajo, y trabajo de igual valor, con una intensidad de <b>40 horas académicas</b>.
+          Por haber cumplido y aprobado satisfactoriamente el programa de formación corporativa en cumplimiento del <b>Artículo 3 del Acuerdo Ministerial MDT-2025-006</b>, abordando los ejes de derechos laborales de mujeres y hombres, igualdad de género, erradicación de violencia y no discriminación en el centro de trabajo, y trabajo de igual valor, con una intensidad de <b>40 horas académicas</b>.
         </div>
         
         <div class="firmas-area">
